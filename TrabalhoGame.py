@@ -1,13 +1,7 @@
-import pygame
+from code.game import Game
 
-print("Setup Start")
-pygame.init()
-window = pygame.display.set_mode(size=(600, 480))
+game = Game()
+game.run()
 
-print("Loop Setup Start")
-while True:
-   for event in pygame.event.get():
-       if event.type == pygame.QUIT: #Evento para fechar a janela
-           pygame.quit()
-           quit()
+
 
